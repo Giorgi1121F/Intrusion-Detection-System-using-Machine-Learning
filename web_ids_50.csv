@@ -1,0 +1,51 @@
+url,label
+/index.php?id=1 OR 1=1,attack
+/support/ticket/new,normal
+/static/css/main.css,normal
+/news?id=42,normal
+/contact,normal
+/login?next=//evil.example.com/%2e%2e,attack
+"/index.php?id=1 UNION SELECT username,password FROM users",attack
+/search?q=wireless+mouse,normal
+/search?q=<script>alert(1)</script>,attack
+/logout,normal
+/page.php?file=../../etc/passwd,attack
+/images/logo.png,normal
+/profile/view?id=18,normal
+/about,normal
+/item?id=5 AND SLEEP(2),attack
+/item?id=5 AND 1=1,attack
+/blog/2026/01/welcome,normal
+/account/settings,normal
+/api/v1/users?cmd=cat+/etc/passwd,attack
+/,normal
+/view?template=../../../../etc/passwd,attack
+/api/v1/orders?status=paid,normal
+/download?file=..\..\windows\win.ini,attack
+/submit?data=eyJ1c2VyIjoiYWRtaW4iLCJwYXNzIjoiYWRtaW4ifQ==,attack
+/report?name=%27%20OR%20%271%27%3D%271,attack
+/search?q=%3Cscript%3Ealert(1)%3C/script%3E,attack
+/login.php?username=admin&password=admin' OR '1'='1,attack
+/static/js/app.js,normal
+/docs/help?topic=shipping,normal
+/path?dir=..%5C..%5C..%5Cwindows%5Csystem32,attack
+"/search?q=UNION%20SELECT%201,2,3",attack
+/admin?redirect=javascript:alert(1),attack
+/page.php?file=..%2F..%2Fetc%2Fpasswd,attack
+/comment?text=<img src=x onerror=alert(1)>,attack
+/cart,normal
+/index.php?id=1%27%20UNION%20SELECT%20NULL--,attack
+"/api?query=benchmark(1000000,md5(1))",attack
+/index.html,normal
+/login.php?user=admin'--,attack
+"/search?q="" OR 1=1 --",attack
+/products,normal
+/product?id=10; DROP TABLE users,attack
+/products?category=books,normal
+/search?q=python,normal
+/checkout,normal
+/login,normal
+/api/v1/users,normal
+/home,normal
+/products?category=electronics&page=2,normal
+/item?id=5; SELECT * FROM credit_cards,attack

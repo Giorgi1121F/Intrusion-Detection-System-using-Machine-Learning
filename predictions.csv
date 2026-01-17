@@ -1,0 +1,4 @@
+url,prediction,prediction_confidence
+/index.php?id=5,normal,0.7097659331179033
+/search?q=hello,normal,0.8297340977955032
+/page.php?file=../../etc/passwd,attack,0.9713498776077947

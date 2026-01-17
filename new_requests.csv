@@ -1,0 +1,4 @@
+﻿url
+/index.php?id=5
+/search?q=hello
+/page.php?file=../../etc/passwd
